@@ -8,7 +8,7 @@ I believe in: *judgment over skills, shipping over planning, and letting AI ampl
 
 - 🤖 **AI-powered trading systems** — quantitative strategies for crypto markets  
 - 📢 **Content as a byproduct** — writing about what I build, not building to write  
-- 🚀 **Products** — [AIHub](https://github.com/Sofoo1992/AIHub) (AI trading ecosystem) & [雪哒](https://github.com/Sofoo1992/SKiTicket) (ski community app)
+- 🚀 **Products** — [AIHub](https://github.com/MuduiClaw/AIHub) (AI trading ecosystem) & [雪哒](https://github.com/MuduiClaw/SKiTicket) (ski community app)
 
 #### How I work
 
