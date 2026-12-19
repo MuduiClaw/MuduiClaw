@@ -15,7 +15,7 @@ We build multi-protocol model APIs (Anthropic Messages, OpenAI Responses / Chat 
 
 ### Open-Source Repositories
 
-- **[xiuai-labs/api-route-check](https://github.com/xiuai-labs/api-route-check)** — Zero-dependency Node.js CLI to verify LLM API protocol routing, returned model IDs, usage accounting, and prompt pass-through.
+- **[xiuai-labs/api-verify](https://github.com/xiuai-labs/api-verify)** — Open-source 4-layer LLM API authenticity verifier (native protocol & encrypted thinking signatures, tokenizer accounting, Dubias 84-model fingerprint, flagship reasoning probes, and real Claude Code CLI testing) powering [xiu.ai/verify](https://xiu.ai/verify).
 - **[xiuai-labs/xiu-examples](https://github.com/xiuai-labs/xiu-examples)** — Minimal runnable starter configs and SDK examples for major coding agents, frameworks, and Account API reconciliation.
 - **[xiuai-labs/homebrew-tap](https://github.com/xiuai-labs/homebrew-tap)** — Official Homebrew Cask tap for signed and notarized XIU Desktop builds.
 
